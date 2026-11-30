@@ -34,13 +34,15 @@ projects:
   rows:
   - layout: full
     items:
-    - image: /img/es-tmobile-02.jpg
+    - youtube: SDfpcL9mgkY
+      alt: T-Mobile 5G&Me, film of the experience center
   - layout: halves
     items:
     - image: /img/es-tmobile-03.jpg
     - image: /img/es-tmobile-07-hd.jpg
   - layout: carousel
     items:
+    - image: /img/es-tmobile-02.jpg
     - image: /img/es-tmobile-09.jpg
     - image: /img/es-tmobile-10.jpg
     - image: /img/es-tmobile-06-hd.jpg
