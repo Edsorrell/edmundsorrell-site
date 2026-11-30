@@ -195,3 +195,4 @@ body:has(#es):not(.sqs-edit-mode) #container{overflow:clip!important}
 #es .car button:disabled{opacity:.25;cursor:default}
 @media (max-width:760px){#es .car .crt{gap:10px}#es .car .crs{height:56vw;max-width:78vw}#es .car button{display:none}}
 @media (prefers-reduced-motion:reduce){#es .car .crt{scroll-behavior:auto}#es .car .crs{transition:none}}
+#es .car .crs video{display:block;width:100%;height:100%;object-fit:cover}

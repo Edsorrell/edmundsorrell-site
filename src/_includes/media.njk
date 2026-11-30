@@ -8,7 +8,7 @@
 <span class="im{% if cls %} {{ cls }}{% endif %}">{{ img(it, alt) }}</span>
 {%- endif -%}
 {%- endmacro -%}
-{%- macro slide(it, alt) -%}{%- set d = it.image | dims -%}<span class="crs" style="aspect-ratio:{{ d[0] }}/{{ d[1] }}"><img src="{{ it.image }}" alt="{{ it.alt or alt }}" width="{{ d[0] }}" height="{{ d[1] }}" loading="lazy"></span>{%- endmacro -%}
+{%- macro slide(it, alt) -%}{%- if it.video -%}{%- set d = it.poster | dims -%}<span class="crs crv" style="aspect-ratio:{{ d[0] }}/{{ d[1] }}"><video src="{{ it.video }}" poster="{{ it.poster }}" muted loop playsinline autoplay preload="metadata" aria-label="{{ it.alt or alt }}"></video></span>{%- else -%}{%- set d = it.image | dims -%}<span class="crs" style="aspect-ratio:{{ d[0] }}/{{ d[1] }}"><img src="{{ it.image }}" alt="{{ it.alt or alt }}" width="{{ d[0] }}" height="{{ d[1] }}" loading="lazy"></span>{%- endif -%}{%- endmacro -%}
 {%- macro row(r, alt) -%}
 {%- set i = r.items -%}
 {%- if r.layout == "full" -%}{{ item(i[0], "f", alt) }}

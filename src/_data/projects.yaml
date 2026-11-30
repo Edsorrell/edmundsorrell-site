@@ -191,15 +191,13 @@ projects:
     - image: /img/es-adt-04.jpg
   - layout: carousel
     items:
-    - image: /img/es-adt-03.jpg
-    - image: /img/es-adt-05.jpg
-    - image: /img/es-adt-06.jpg
-  - layout: video-stack
-    items:
     - video: /media/es-adt-pool.mp4
       poster: /img/es-adt-pool-poster.jpg
       autoplay: true
       alt: ADT Protection Pool, a visitor falling into the ball pit
+    - image: /img/es-adt-03.jpg
+    - image: /img/es-adt-05.jpg
+    - image: /img/es-adt-06.jpg
     - image: /img/es-adt-07.jpg
     - image: /img/es-adt-08.jpg
 - id: vodafone-mwc
