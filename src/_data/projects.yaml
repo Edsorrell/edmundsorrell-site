@@ -217,13 +217,17 @@ projects:
   rows:
   - layout: full
     items:
-    - image: /img/jm-1707.jpg
+    - youtube: BL9WdV06PmQ
+      autoplay: true
+      poster: /img/jm-1707.jpg
+      alt: JW Marriott Venice grand opening celebration, film
   - layout: halves
     items:
     - image: /img/gwb-4306.jpg
     - image: /img/gwb-4455.jpg
   - layout: carousel
     items:
+    - image: /img/jm-1707.jpg
     - image: /img/gwb-4431.jpg
     - image: /img/gwb-4427.jpg
     - image: /img/jm-3304.jpg
