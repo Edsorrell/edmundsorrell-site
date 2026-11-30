@@ -207,47 +207,6 @@ projects:
     - image: /img/es-adt-06.jpg
     - image: /img/es-adt-07.jpg
     - image: /img/es-adt-08.jpg
-- id: vodafone-mwc
-  client: Vodafone
-  title: Mobile World Congress
-  concept: true
-  role: Creative Lead, Barcelona
-  description: An exhibition environment for Vodafone at Mobile World Congress, Barcelona.
-  credit: ''
-  rows:
-  - layout: full
-    items:
-    - image: /img/8.jpg
-  - layout: wide-right
-    items:
-    - image: /img/3.jpg
-    - image: /img/4.jpg
-  - layout: carousel
-    items:
-    - image: /img/5.jpg
-    - image: /img/6.jpg
-    - image: /img/2.jpg
-- id: vodafone-power-of-voice
-  client: Vodafone
-  title: Power of Voice
-  concept: true
-  role: 3D Creative Lead, London
-  description: A campaign environment for Vodafone’s Power of Voice, London.
-  credit: ''
-  rows:
-  - layout: full
-    items:
-    - image: /img/covent-garden.jpg
-  - layout: tall-landscape
-    items:
-    - image: /img/plinth.jpg
-    - image: /img/sation.png
-  - layout: carousel
-    items:
-    - image: /img/bus-stop.png
-    - image: /img/retail.png
-    - image: /img/retail2.png
-    - image: /img/phone.jpg
 - id: jw-marriott-venice
   client: JW Marriott
   title: Venice Hotel Launch
@@ -335,6 +294,47 @@ projects:
     - image: /img/es-procore-13.jpg
     - image: /img/es-procore-14.jpg
     - image: /img/es-procore-15.jpg
+- id: vodafone-mwc
+  client: Vodafone
+  title: Mobile World Congress
+  concept: true
+  role: Creative Lead, Barcelona
+  description: An exhibition environment for Vodafone at Mobile World Congress, Barcelona.
+  credit: ''
+  rows:
+  - layout: full
+    items:
+    - image: /img/8.jpg
+  - layout: wide-right
+    items:
+    - image: /img/3.jpg
+    - image: /img/4.jpg
+  - layout: carousel
+    items:
+    - image: /img/5.jpg
+    - image: /img/6.jpg
+    - image: /img/2.jpg
+- id: vodafone-power-of-voice
+  client: Vodafone
+  title: Power of Voice
+  concept: true
+  role: 3D Creative Lead, London
+  description: A campaign environment for Vodafone’s Power of Voice, London.
+  credit: ''
+  rows:
+  - layout: full
+    items:
+    - image: /img/covent-garden.jpg
+  - layout: tall-landscape
+    items:
+    - image: /img/plinth.jpg
+    - image: /img/sation.png
+  - layout: carousel
+    items:
+    - image: /img/bus-stop.png
+    - image: /img/retail.png
+    - image: /img/retail2.png
+    - image: /img/phone.jpg
 - id: intel-garden
   client: Intel
   title: Garden of AI
