@@ -41,10 +41,13 @@ projects:
     - image: /img/es-tmobile-07-hd.jpg
   - layout: carousel
     items:
-    - image: /img/es-tmobile-05-hd.jpg
+    - image: /img/es-tmobile-09.jpg
+    - image: /img/es-tmobile-10.jpg
     - image: /img/es-tmobile-06-hd.jpg
-    - image: /img/es-tmobile-01.jpg
+    - image: /img/es-tmobile-11.jpg
     - image: /img/es-tmobile-08-hd.jpg
+    - image: /img/es-tmobile-05-hd.jpg
+    - image: /img/es-tmobile-01.jpg
 - id: pepsi
   client: Pepsi
   title: Champions League Final
