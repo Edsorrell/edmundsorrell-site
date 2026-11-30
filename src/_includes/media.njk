@@ -1,11 +1,11 @@
 {%- macro img(it, alt) -%}<img src="{{ it.image }}" alt="{{ it.alt or alt }}" loading="lazy"{% if it.crop %} style="{{ it.crop }}"{% endif %}>{%- endmacro -%}
 {%- macro item(it, cls, alt) -%}
 {%- if it.youtube -%}
-<span class="im yt{% if cls %} {{ cls }}{% endif %}"><iframe src="https://www.youtube-nocookie.com/embed/{{ it.youtube }}?autoplay=1&mute=1&loop=1&playlist={{ it.youtube }}&playsinline=1&rel=0&modestbranding=1&controls=1" title="{{ it.alt or alt }}" loading="lazy" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></span>
+<span class="im yt tap{% if cls %} {{ cls }}{% endif %}" data-yt="{{ it.youtube }}" role="button" tabindex="0" aria-label="Play film: {{ it.alt or alt }}"><img src="{{ it.poster }}" alt="{{ it.alt or alt }}" loading="lazy"><span class="tb" aria-hidden="true"><i><b></b></i><span>Play film{% if it.duration %} <span class="d">{{ it.duration }}</span>{% endif %}</span></span></span>
 {%- elif it.video and not it.autoplay -%}
 <span class="im {{ cls }} fv play"><video src="{{ it.video }}"{% if it.stream %} data-hls="{{ it.stream }}"{% endif %} poster="{{ it.poster }}" controls playsinline preload="metadata" aria-label="{{ it.alt or alt }}"></video><span class="pb" aria-hidden="true"><i><b></b></i><span>Play film <span class="d">{{ it.duration }}</span></span></span></span>
 {%- elif it.video -%}
-<span class="im vd{% if cls == 'f' %} f{% endif %}"><video src="{{ it.video }}" poster="{{ it.poster }}" autoplay loop muted playsinline preload="auto" aria-label="{{ it.alt or alt }}"></video></span>
+<span class="im vd{% if cls == 'f' %} f{% endif %}{% if it.full %} tap{% endif %}"{% if it.full %} data-full="{{ it.full }}"{% if it.full_poster %} data-full-poster="{{ it.full_poster }}"{% endif %} role="button" tabindex="0" aria-label="Play the full film with sound"{% endif %}><video src="{{ it.video }}" poster="{{ it.poster }}" autoplay loop muted playsinline preload="auto" aria-label="{{ it.alt or alt }}"></video>{% if it.full %}<span class="tb" aria-hidden="true"><i><b></b></i><span>Play film{% if it.duration %} <span class="d">{{ it.duration }}</span>{% endif %}</span></span>{% endif %}</span>
 {%- else -%}
 <span class="im{% if cls %} {{ cls }}{% endif %}">{{ img(it, alt) }}</span>
 {%- endif -%}

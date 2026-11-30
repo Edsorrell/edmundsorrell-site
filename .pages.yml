@@ -88,6 +88,7 @@ content:
                   - { name: image, label: Image, type: image, options: { media: images } }
                   - { name: video, label: Video (instead of image), type: file, options: { media: videos } }
                   - { name: youtube, label: YouTube video ID (instead of image or video), type: string }
+                  - { name: full, label: Full film with sound (plays when the loop is tapped), type: file, options: { media: videos } }
                   - { name: stream, label: Streaming version (Claude sets this up – leave as is), type: string }
                   - { name: poster, label: Video poster image, type: image, options: { media: images } }
                   - { name: autoplay, label: Silent looping video (off = film with play button), type: boolean }
