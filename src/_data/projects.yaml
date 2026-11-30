@@ -38,6 +38,7 @@ projects:
     - youtube: SDfpcL9mgkY
       alt: T-Mobile 5G&Me, film of the experience center
       poster: /img/es-tmobile-02.jpg
+      autoplay: true
   - layout: halves
     items:
     - image: /img/es-tmobile-03.jpg

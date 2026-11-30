@@ -1,6 +1,8 @@
 {%- macro img(it, alt) -%}<img src="{{ it.image }}" alt="{{ it.alt or alt }}" loading="lazy"{% if it.crop %} style="{{ it.crop }}"{% endif %}>{%- endmacro -%}
 {%- macro item(it, cls, alt) -%}
-{%- if it.youtube -%}
+{%- if it.youtube and it.autoplay -%}
+<span class="im yt ya{% if cls %} {{ cls }}{% endif %}"><img src="{{ it.poster }}" alt="" aria-hidden="true"><iframe src="https://www.youtube.com/embed/{{ it.youtube }}?autoplay=1&mute=1&loop=1&playlist={{ it.youtube }}&playsinline=1&controls=1&rel=0&modestbranding=1" title="{{ it.alt or alt }}" allow="autoplay; encrypted-media; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></span>
+{%- elif it.youtube -%}
 <span class="im yt tap{% if cls %} {{ cls }}{% endif %}" data-yt="{{ it.youtube }}" role="button" tabindex="0" aria-label="Play film: {{ it.alt or alt }}"><img src="{{ it.poster }}" alt="{{ it.alt or alt }}" loading="lazy"><span class="tb" aria-hidden="true"><i><b></b></i><span>Play film{% if it.duration %} <span class="d">{{ it.duration }}</span>{% endif %}</span></span></span>
 {%- elif it.video and not it.autoplay -%}
 <span class="im {{ cls }} fv play"><video src="{{ it.video }}"{% if it.stream %} data-hls="{{ it.stream }}"{% endif %} poster="{{ it.poster }}" controls playsinline preload="metadata" aria-label="{{ it.alt or alt }}"></video><span class="pb" aria-hidden="true"><i><b></b></i><span>Play film <span class="d">{{ it.duration }}</span></span></span></span>
