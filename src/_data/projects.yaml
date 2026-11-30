@@ -83,22 +83,21 @@ projects:
   rows:
   - layout: full
     items:
-    - video: /media/es-nissan-loop.mp4
-      poster: /img/es-nissan-loop-poster.jpg
-      autoplay: true
-      alt: Nissan at the 2013 Detroit auto show, the halo stand
+    - image: /img/es-nissan-01-hd.jpg
   - layout: halves
     items:
     - image: /img/es-nissan-02-hd.jpg
     - image: /img/nissan-naias-55.jpg
   - layout: carousel
     items:
-    - image: /img/es-nissan-01-hd.jpg
     - image: /img/es-nissan-03-hd.jpg
     - image: /img/nissan-naias-59.jpg
     - image: /img/nissan-naias-83.jpg
     - image: /img/nissan-naias-41.jpg
     - image: /img/nissan-sport-sedan-concept-unveiling.png
+    - video: /media/es-nissan-loop.mp4
+      poster: /img/es-nissan-loop-poster.jpg
+      alt: Nissan at the 2013 Detroit auto show, the halo stand
 - id: google-next
   client: Google
   title: G Suite & Hardware Showcases
