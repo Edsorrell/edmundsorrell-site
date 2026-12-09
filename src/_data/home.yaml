@@ -13,16 +13,41 @@ selected:
   title: 5G & Me
   concept: false
   dark_fade: false
-- project: pepsi
-  image: /img/es-pepsi-01-hd.jpg
-  client: Pepsi
-  title: Champions League Final
+- project: vestis
+  image: /img/es-vestis-01.jpg
+  client: Vestis
+  title: NYSE Listing
   concept: false
-  dark_fade: false
+  dark_fade: true
+- project: procore-groundbreak
+  image: /img/es-procore-04.jpg
+  client: Procore
+  title: Groundbreak
+  concept: false
+  dark_fade: true
 - project: nissan-global
   image: /img/es-nissan-01-hd.jpg
   client: Nissan
   title: Global Motor Show Experiences
+  concept: false
+  dark_fade: false
+- project: jw-marriott-venice
+  image: /img/jm-1707.jpg
+  client: JW Marriott
+  title: Venice Hotel Launch
+  concept: false
+  dark_fade: true
+- project: adt-ces
+  image: /img/es-adt-01.jpg
+  client: ADT
+  title: CES Brand Showcase
+  concept: false
+  dark_fade: true
+more:
+- project: pepsi
+  image: /img/es-pepsi-01-hd.jpg
+  client: Pepsi
+  title: Champions League Final
   concept: false
   dark_fade: false
 - project: google-next
@@ -43,37 +68,12 @@ selected:
   title: Great British Bears
   concept: false
   dark_fade: false
-more:
 - project: apec
   image: /img/bz4_1494_53335501130_o.jpg
   client: APEC
   title: Leaders Week
   concept: false
   dark_fade: false
-- project: adt-ces
-  image: /img/es-adt-01.jpg
-  client: ADT
-  title: CES Brand Showcase
-  concept: false
-  dark_fade: true
-- project: jw-marriott-venice
-  image: /img/jm-1707.jpg
-  client: JW Marriott
-  title: Venice Hotel Launch
-  concept: false
-  dark_fade: true
-- project: vestis
-  image: /img/es-vestis-01.jpg
-  client: Vestis
-  title: NYSE Listing
-  concept: false
-  dark_fade: true
-- project: procore-groundbreak
-  image: /img/es-procore-04.jpg
-  client: Procore
-  title: Groundbreak
-  concept: false
-  dark_fade: true
 - project: vodafone-mwc
   image: /img/8.jpg
   client: Vodafone
