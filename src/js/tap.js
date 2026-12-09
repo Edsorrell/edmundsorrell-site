@@ -5,7 +5,7 @@ document.querySelectorAll('.tap').forEach(function (el) {
     el.classList.add('on'); el.removeAttribute('role'); el.removeAttribute('tabindex');
     if (el.dataset.yt) {
       var id = el.dataset.yt, f = document.createElement('iframe');
-      f.src = 'https://www.youtube-nocookie.com/embed/' + id + '?autoplay=1&playsinline=1&rel=0&modestbranding=1';
+      f.src = 'https://www.youtube.com/embed/' + id + '?autoplay=1&playsinline=1&rel=0&modestbranding=1';
       f.title = el.getAttribute('aria-label') || 'Film';
       f.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen = true;
       f.referrerPolicy = 'strict-origin-when-cross-origin';

@@ -35,10 +35,11 @@ projects:
   rows:
   - layout: full
     items:
-    - youtube: SDfpcL9mgkY
-      alt: T-Mobile 5G&Me, film of the experience center
-      poster: /img/es-tmobile-02.jpg
+    - video: /media/es-tmobile-loop.mp4
+      poster: /img/es-tmobile-loop-poster.jpg
+      alt: T-Mobile 5G&Me experience center, highlights
       autoplay: true
+      full_youtube: SDfpcL9mgkY
   - layout: halves
     items:
     - image: /img/es-tmobile-03.jpg
