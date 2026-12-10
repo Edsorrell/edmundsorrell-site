@@ -106,22 +106,14 @@ content:
       - { name: intro_lead, label: Heading – first part (dark), type: string }
       - { name: intro_follow, label: Heading – second part (grey), type: text }
       - { name: profile, label: Profile paragraphs, type: text, list: true }
-      - name: approach
-        label: Approach (3 columns)
+      - { name: success_label, label: Section heading, type: string }
+      - name: success
+        label: A successful project is (3 columns)
         type: object
         list: { min: 3, max: 3 }
         fields:
           - { name: title, label: Title, type: string }
           - { name: text, label: Text, type: text }
-      - { name: success_label, label: List heading, type: string }
-      - name: success
-        label: A successful project is
-        type: object
-        list: true
-        fields:
-          - { name: title, label: Title, type: string }
-          - { name: text, label: Text, type: string }
-      - { name: capabilities, label: Capabilities, type: string, list: true }
       - { name: clients, label: Clients, type: string, list: true }
       - { name: agencies, label: Agencies, type: string, list: true }
 
@@ -139,6 +131,5 @@ content:
       - { name: phone_link, label: Phone (digits only, with +1), type: string }
       - { name: location, label: Location line, type: string }
       - { name: linkedin, label: LinkedIn URL, type: string }
-      - { name: instagram, label: Instagram URL, type: string }
       - { name: description, label: Search engine description, type: text }
       - { name: share_image, label: Image shown when the link is shared, type: image, options: { media: images } }
