@@ -153,10 +153,11 @@ projects:
   rows:
   - layout: full
     items:
-    - youtube: BL9WdV06PmQ
+    - video: /media/es-jwm-loop.mp4
+      poster: /img/es-jwm-loop-poster.jpg
+      alt: JW Marriott Venice opening celebration, highlights
       autoplay: true
-      poster: /img/jm-1707.jpg
-      alt: JW Marriott Venice grand opening celebration, film
+      full_youtube: BL9WdV06PmQ
   - layout: halves
     items:
     - image: /img/gwb-4306.jpg
