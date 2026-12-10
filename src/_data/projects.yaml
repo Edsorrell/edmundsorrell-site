@@ -302,6 +302,66 @@ projects:
     - image: /img/bs5_7608_53339234675_o.jpg
     - image: /img/apec-leaders-week-friday_53343474111_o.jpg
     - image: /img/bs2_1592_53335083403_o.jpg
+- id: figma-config
+  client: Figma
+  title: Config 2025
+  concept: true
+  role: Group Creative Director, San Francisco
+  description: 'A concept for Figma’s annual design and development conference, built around the Friends of Figma community: FigJam brought to life as a social space, a Moscone Makers Market, a portal into the FigmaVerse, a Maker Stage, and a general session that turns into Dark Mode after hours.'
+  credit: ''
+  rows:
+  - layout: full
+    items:
+    - image: /img/figjam-irl-neon-collaboration-booth.png
+  - layout: halves
+    items:
+    - image: /img/makers-pavilion-at-the-expo.png
+    - image: /img/config-conference_-welcome-day-01.png
+  - layout: carousel
+    items:
+    - image: /img/figjam-irl_-colorful-conference-installation.png
+    - image: /img/maker-stage-expo-showcase.png
+    - image: /img/neon-config-dark-mode-stage.png
+- id: intel-garden
+  client: Intel
+  title: Garden of AI
+  concept: true
+  role: Group Creative Director, Las Vegas
+  description: 'A concept for Intel AI Everywhere: a living garden where every visitor plants a seed. A short prompt on their phone grows a one-of-a-kind AI flower that blooms across a central LED column among illuminated trees, then follows them home as a way into Intel’s enterprise AI story.'
+  credit: ''
+  rows:
+  - layout: full
+    items:
+    - image: /img/es-c-intel-garden-01.jpg
+  - layout: halves
+    items:
+    - image: /img/es-c-intel-garden-02.jpg
+    - image: /img/es-c-intel-garden-05.jpg
+  - layout: carousel
+    items:
+    - image: /img/es-c-intel-garden-03.jpg
+    - image: /img/es-c-intel-garden-04.jpg
+    - image: /img/es-c-intel-garden-06.jpg
+- id: amazon-relaycon
+  client: Amazon
+  title: RelayCon 2025
+  concept: true
+  role: Group Creative Director, Las Vegas
+  description: A concept for Amazon’s conference for Relay freight carriers, staged as mission training for peak season. The floor follows the carrier journey through four zones, Book, Load, Haul and Deliver, with cinematic monoliths, a central fuel hub and a keynote framed in light.
+  credit: ''
+  rows:
+  - layout: full
+    items:
+    - image: /img/es-c-amazon-relaycon-01-v2.jpg
+  - layout: wide-right
+    items:
+    - image: /img/es-c-amazon-relaycon-07-v2.jpg
+    - image: /img/es-c-amazon-relaycon-02-v2.jpg
+  - layout: carousel
+    items:
+    - image: /img/es-c-amazon-relaycon-08-v2.jpg
+    - image: /img/es-c-amazon-relaycon-04-v2.jpg
+    - image: /img/es-c-amazon-relaycon-09-v2.jpg
 - id: vodafone-mwc
   client: Vodafone
   title: Mobile World Congress
@@ -343,26 +403,6 @@ projects:
     - image: /img/retail.png
     - image: /img/retail2.png
     - image: /img/phone.jpg
-- id: intel-garden
-  client: Intel
-  title: Garden of AI
-  concept: true
-  role: Group Creative Director, Las Vegas
-  description: 'A concept for Intel AI Everywhere: a living garden where every visitor plants a seed. A short prompt on their phone grows a one-of-a-kind AI flower that blooms across a central LED column among illuminated trees, then follows them home as a way into Intel’s enterprise AI story.'
-  credit: ''
-  rows:
-  - layout: full
-    items:
-    - image: /img/es-c-intel-garden-01.jpg
-  - layout: halves
-    items:
-    - image: /img/es-c-intel-garden-02.jpg
-    - image: /img/es-c-intel-garden-05.jpg
-  - layout: carousel
-    items:
-    - image: /img/es-c-intel-garden-03.jpg
-    - image: /img/es-c-intel-garden-04.jpg
-    - image: /img/es-c-intel-garden-06.jpg
 - id: aia26
   client: AIA26
   title: Built to Inspire
@@ -383,43 +423,3 @@ projects:
     - image: /img/es-c-aia26-04-v2.jpg
     - image: /img/es-c-aia26-05-v2.jpg
     - image: /img/es-c-aia26-06.jpg
-- id: figma-config
-  client: Figma
-  title: Config 2025
-  concept: true
-  role: Group Creative Director, San Francisco
-  description: 'A concept for Figma’s annual design and development conference, built around the Friends of Figma community: FigJam brought to life as a social space, a Moscone Makers Market, a portal into the FigmaVerse, a Maker Stage, and a general session that turns into Dark Mode after hours.'
-  credit: ''
-  rows:
-  - layout: full
-    items:
-    - image: /img/figjam-irl-neon-collaboration-booth.png
-  - layout: halves
-    items:
-    - image: /img/makers-pavilion-at-the-expo.png
-    - image: /img/config-conference_-welcome-day-01.png
-  - layout: carousel
-    items:
-    - image: /img/figjam-irl_-colorful-conference-installation.png
-    - image: /img/maker-stage-expo-showcase.png
-    - image: /img/neon-config-dark-mode-stage.png
-- id: amazon-relaycon
-  client: Amazon
-  title: RelayCon 2025
-  concept: true
-  role: Group Creative Director, Las Vegas
-  description: A concept for Amazon’s conference for Relay freight carriers, staged as mission training for peak season. The floor follows the carrier journey through four zones, Book, Load, Haul and Deliver, with cinematic monoliths, a central fuel hub and a keynote framed in light.
-  credit: ''
-  rows:
-  - layout: full
-    items:
-    - image: /img/es-c-amazon-relaycon-01-v2.jpg
-  - layout: wide-right
-    items:
-    - image: /img/es-c-amazon-relaycon-07-v2.jpg
-    - image: /img/es-c-amazon-relaycon-02-v2.jpg
-  - layout: carousel
-    items:
-    - image: /img/es-c-amazon-relaycon-08-v2.jpg
-    - image: /img/es-c-amazon-relaycon-04-v2.jpg
-    - image: /img/es-c-amazon-relaycon-09-v2.jpg

@@ -74,6 +74,24 @@ more:
   title: Leaders Week
   concept: false
   dark_fade: false
+- project: figma-config
+  image: /img/figjam-irl-neon-collaboration-booth.png
+  client: Figma
+  title: Config 2025
+  concept: true
+  dark_fade: true
+- project: intel-garden
+  image: /img/es-c-intel-garden-01.jpg
+  client: Intel
+  title: Garden of AI
+  concept: true
+  dark_fade: false
+- project: amazon-relaycon
+  image: /img/es-c-amazon-relaycon-01-v2.jpg
+  client: Amazon
+  title: RelayCon 2025
+  concept: true
+  dark_fade: false
 - project: vodafone-mwc
   image: /img/8.jpg
   client: Vodafone
@@ -86,27 +104,9 @@ more:
   title: Power of Voice
   concept: true
   dark_fade: true
-- project: intel-garden
-  image: /img/es-c-intel-garden-01.jpg
-  client: Intel
-  title: Garden of AI
-  concept: true
-  dark_fade: false
 - project: aia26
   image: /img/es-c-aia26-01.jpg
   client: AIA26
   title: Built to Inspire
   concept: true
   dark_fade: true
-- project: figma-config
-  image: /img/figjam-irl-neon-collaboration-booth.png
-  client: Figma
-  title: Config 2025
-  concept: true
-  dark_fade: true
-- project: amazon-relaycon
-  image: /img/es-c-amazon-relaycon-01-v2.jpg
-  client: Amazon
-  title: RelayCon 2025
-  concept: true
-  dark_fade: false
