@@ -8,7 +8,14 @@ cssFile: home
 {%- macro card(c, cls) -%}
 <a class="t {{ cls }}{% if c.dark_fade %} dk{% endif %}" href="/work#{{ c.project }}"><span class="im"><img src="{{ c.image }}" alt="{{ c.client }}, {{ c.title }}" loading="lazy"></span><span class="cap{% if c.concept %} cc{% endif %}"><span class="ttl"><span class="cl">{{ c.client }}</span> <span class="mu">{{ c.title }}</span>{% if c.concept %}<span class="tag">Concept</span>{% endif %}</span></span></a>
 {%- endmacro -%}
+<section class="hero" aria-label="Introduction"><video src="/media/es-reel.mp4" poster="/img/es-reel-poster.jpg" muted loop playsinline autoplay preload="auto" aria-label="Highlights from selected projects"></video><div class="hs"></div>
 <p class="intro i2"><span class="b">{% for w in home.lead | words %}<span class="wd"><span style="--d:{{ loop.index0 }}">{{ w }}</span></span>{% if not loop.last %} {% endif %}{% endfor %}</span> <span class="g">{% set off = (home.lead | words).length %}{% for w in home.follow | words %}<span class="wd"><span style="--d:{{ loop.index0 + off }}">{{ w }}</span></span>{% if not loop.last %} {% endif %}{% endfor %}</span></p>
+<button class="rb" type="button" aria-label="Pause reel">Pause</button></section>
+<script>(function(){var h=document.querySelector('.hero');if(!h)return;var v=h.querySelector('video'),b=h.querySelector('.rb'),hd=document.querySelector('.hd'),rm=matchMedia('(prefers-reduced-motion: reduce)').matches,user=rm;
+document.documentElement.classList.add('has-hero');if(rm)v.removeAttribute('autoplay');
+function set(){b.textContent=v.paused?'Play':'Pause'}
+b.addEventListener('click',function(){if(v.paused){user=false;v.play()}else{user=true;v.pause()}set()});v.addEventListener('play',set);v.addEventListener('pause',set);
+new IntersectionObserver(function(e){e.forEach(function(x){document.documentElement.classList.toggle('over-hero',x.isIntersecting);if(x.isIntersecting){if(!user)v.play().catch(function(){})}else v.pause()})},{rootMargin:'-70px 0px 0px 0px'}).observe(h);set()})()</script>
 <div class="sw"><span>Selected work</span><a href="/work">All projects →</a></div>
 <section class="grid" aria-label="Selected work">{% for c in home.selected %}{{ card(c, "wide" if loop.first else "half") }}{% endfor %}</section>
 
